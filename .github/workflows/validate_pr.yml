@@ -15,12 +15,12 @@ permissions:
 
 jobs:
   validate_pr:
-    if: github.event.pull_request.head.repo.owner.login == 'LabKey'
+    if: github.event.pull_request.head.repo.owner.login == 'labkey-tchad'
     runs-on: ubuntu-latest
 
     steps:
       - name: Validate PR Branches
-        uses: LabKey/gitHubActions/validate-pr@develop
+        uses: LabKey/gitHubActions/validate-pr@fb_composite_actions
         with:
           pr_base: ${{ github.event.pull_request.base.ref }}
           pr_head: ${{ github.event.pull_request.head.ref }}
